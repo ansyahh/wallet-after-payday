@@ -19,6 +19,9 @@ const beats: LedgerBeat[] = [
 ];
 
 function renderLedger(entries: LedgerBeat[]): string {
+  if (entries.length !== 3 || entries.some((beat) => !beat.when || !beat.what)) {
+    throw new Error("the ledger needs exactly three complete beats");
+  }
   const [morning, midnight, aftermath] = entries;
   return (
     `${morning.when} ${morning.what}; ${midnight.when} ${midnight.what}, ` +
