@@ -10,4 +10,4 @@ One honest line from a wallet the day after payday, for the
 
 `main.ts` (Node 22) writes the single line to `/output/entry.txt`
 (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The line
-is 178 characters, inside the 200-character limit.
+is 177 characters, inside the 200-character limit.
